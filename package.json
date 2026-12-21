@@ -1,12 +1,13 @@
 {
   "name": "cypress-project",
   "version": "1.0.0",
-  "description": "",
+  "description": "Cypress E2E automation suite with Page Object Model and JSON fixtures",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "npx cypress run",
+    "test:open": "npx cypress open"
   },
-  "keywords": [],
+  "keywords": ["cypress", "e2e", "pom"],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
